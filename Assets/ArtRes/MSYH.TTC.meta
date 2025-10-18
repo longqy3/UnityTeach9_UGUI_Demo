@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: c016bd04b9c50c44884810efe743e500
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Microsoft YaHei
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a1909ceee594ed34d95a19577d4522bb, type: 3}
+  - {fileID: 12800000, guid: 66517fd4abdb0544caf12e52bfeba228, type: 3}
+  - {fileID: 12800000, guid: 386c4616bdac27847a67b7401c03b940, type: 3}
+  - {fileID: 12800000, guid: 5f192dd0a94391e4a973fb52d4f3d10e, type: 3}
+  - {fileID: 12800000, guid: bebd4bdf9363767499bb65134b3fa429, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
